@@ -2,8 +2,9 @@
 ## Title: GearSlotBindings
 ## Notes: Keybinds that use each equipped gear slot.
 ## Author: EinBaum
-## Version: 1.0.1
+## Version: 1.0.2
 ## Category: Combat
 ## IconTexture: Interface\Icons\INV_Jewelry_Talisman_01
+## X-Curse-Project-ID: 1867836
 
 GearSlotBindings.lua

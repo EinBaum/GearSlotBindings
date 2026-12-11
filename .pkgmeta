@@ -1,0 +1,6 @@
+package-as: GearSlotBindings
+
+ignore:
+  - README.md
+  - screenshot.webp
+  - logo.png
